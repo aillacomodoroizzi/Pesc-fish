@@ -1,0 +1,125 @@
+
+/* Página principal */
+.page {
+  background-color: #f4f6f8;
+  color: #333333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: gold;
+}
+
+.user {
+  background: white;
+  border-radius: 50%;
+  padding: 8px;
+  color: #1e4a64;
+}
+
+/* Conteúdo principal */
+.main {
+  flex: 1;
+  max-width: 900px;
+  margin: 5% auto 80px auto;
+  padding: 0 20px;
+}
+
+/* Seções principais */
+.section {
+  background-color: #ffffff;
+  padding: 20px 25px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  color: #184F62;
+}
+
+/* Opções de frete */
+.freteItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.freteItem input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #2995BD;
+}
+
+.freteItem label {
+  font-size: 1.1em;
+  color: #073753b9;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Resumo do pedido */
+.resumoItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  font-weight: bold;
+  color: #073753e1;
+}
+
+/* Botão */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #2995BD;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s ease;
+  text-align: center;
+}
+
+.btn a {
+  text-decoration: none;
+  color: white;
+  display: block;
+}
+
+.btn:hover {
+  background-color: #184F62;
+}
+
+/* Rodapé */
+.footer {
+  background-color: #184F62;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9em;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.social a {
+  font-size: 1.3em;
+}

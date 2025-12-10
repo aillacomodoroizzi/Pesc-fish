@@ -1,0 +1,139 @@
+
+
+/* ====== LAYOUT PRINCIPAL ====== */
+
+.background {
+  min-height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-light);
+  display: flex;
+  justify-content: center;
+  padding-top: 150px;
+}
+
+.container_img {
+  display: flex;
+  gap: 60px;
+  width: 90%;
+  max-width: 1500px;
+}
+
+/* ====== MINIATURAS ====== */
+
+.img_secundaria_div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.img_secundaria {
+  height: 150px;
+  width: 150px;
+  border-radius: 12px;
+  cursor: pointer;
+  object-fit: cover;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.12);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.img_secundaria:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.20);
+}
+
+/* ====== IMAGEM PRINCIPAL ====== */
+
+.img_primaria {
+  height: 550px;
+  width: 550px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.18);
+}
+
+/* ====== INFORMAÇÕES DO PRODUTO ====== */
+
+.div_info_produto {
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  gap: 25px;
+}
+
+.info_produto {
+  background-color: #fff;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.12);
+}
+
+.info_produto h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+.info_produto p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.preco {
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--secondary);
+  margin-bottom: 20px;
+}
+
+/* ====== BOTÃO ====== */
+
+.button_addCarrinho {
+  background-color: var(--primary);
+  height: 60px;
+  width: 100%;
+  border-radius: 12px;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s ease;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+.button_addCarrinho:hover {
+  background-color: #084857;
+  transform: translateY(-3px);
+}
+
+/* ====== RESPONSIVIDADE ====== */
+
+@media (max-width: 1100px) {
+  .container_img {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .div_info_produto {
+    width: 90%;
+  }
+
+  .img_primaria {
+    width: 420px;
+    height: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .img_primaria {
+    width: 300px;
+    height: 300px;
+  }
+
+  .img_secundaria {
+    width: 100px;
+    height: 100px;
+  }
+}

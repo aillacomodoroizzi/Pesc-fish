@@ -1,0 +1,76 @@
+  .main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 16px;
+  }
+  .card {
+    margin-bottom: 0px;
+    margin-top: 100px;
+    background-color: #ffffff;
+    padding: 24px;
+    height: 580px;
+    color: #083b66;
+    border-radius: 3px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  }
+  .card h1 {
+    margin-top: 0;
+    font-size: 1.6rem;
+    color: #000000;
+    padding-bottom: 25px;
+  }
+  .field {
+    margin-bottom: 16px;
+  }
+  .field label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #000000;
+  }
+  .field input[type="text"],
+  .field textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 3px;
+    border: 1px solid #86868615;
+    background-color: #ececec;
+    color: #000000;
+  }
+  .textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+  .field input[type="file"] {
+    padding: 8px;
+    background-color: #ecebeb;
+    /* background-color: white; */
+    border-radius: 3px;
+    border: 1px solid #868686;
+    font-size: 14px;
+    color: #000000;
+  }
+  .preview-logo {
+    margin-top: 10px;
+    text-align: center;
+  }
+  .preview-logo img {
+    max-width: 120px;
+    max-height: 120px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  .actions {
+    margin-top: 16px;
+  }
+  .btn {
+    background: linear-gradient(180deg, #66b2ff, #3399ff);
+    color: #ffffff;
+    font-weight: bold;
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(30,167,255,.2), inset 0 1px 0 rgba(255,255,255,.2);
+  }
+  

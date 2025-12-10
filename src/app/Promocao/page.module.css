@@ -1,0 +1,115 @@
+/* ============================== */
+/* SEÇÃO GERAL */
+.promocao_container {
+  padding: 40px 60px;
+  background: #f5fbff;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* TÍTULO */
+.titulo_promo {
+  font-size: 34px;
+  font-weight: bold;
+  color: #0d3c55;
+}
+
+.linha {
+  height: 4px;
+  width: 250px;
+  background: linear-gradient(to right, #0a97c5, #0d3c55);
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+/* GRID DE PRODUTOS */
+.grid_produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition: 0.25s ease;
+  position: relative;
+  border: 1px solid #d6e6ee;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+
+/* TAG PROMOÇÃO */
+.tag_promo {
+  position: absolute;
+  top: 10px;
+  left: -5px;
+  background: #e63946;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transform: rotate(-5deg);
+}
+
+/* IMAGEM */
+.card_img {
+  width: 100%;
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  background-color: #dbe7f1;
+}
+
+/* NOME */
+.card_nome {
+  font-size: 17px;
+  margin-top: 12px;
+  font-weight: 600;
+  color: #0d3c55;
+  min-height: 48px;
+}
+
+/* PREÇOS */
+.preco_antigo {
+  text-decoration: line-through;
+  color: #777;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.preco_novo {
+  color: #1aa15a;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+/* BOTÃO */
+.botao_comprar {
+  margin-top: 14px;
+  background: #0a97c5;
+  color: white;
+  font-size: 16px;
+  width: 100%;
+  height: 42px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.2s ease;
+  border: 0.50px solid #1180a5;;
+}
+
+.botao_comprar:hover {
+  background: #087aa0;
+}

@@ -1,0 +1,88 @@
+/* CONTAINER PRINCIPAL DO FORMULÁRIO */
+.container {
+    max-width: 950px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 1px 5px 5px 1px  rgba(94, 94, 94, 0.286);
+    margin-top: 5rem;
+    border: solid #dcd8d841 ;
+
+
+  }
+  
+  /* TÍTULO */
+  .container h2 {
+    text-align: center;
+    color: #1e7cb3;
+    font-size: 25px;
+    font-style:initial;
+    margin-bottom: 10px;
+    padding: 5px;
+    width: 40%;
+    margin: auto;
+  }
+  
+  /* FORMATAÇÃO DE CAMPOS */
+  .formGroup {
+    margin-bottom: 15px;
+    padding-top: 5px;
+  }
+  
+  .formGroup label {
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    color: #073753b9;
+    margin-top: 5px;
+    
+
+
+  }
+  
+  .formGroup input,
+  .formGroup select {
+    width: 100%;
+    padding: 10px;
+    border: 1.5px solid #cccccca0;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #045686;
+  }
+  
+  /* LINHAS COM MAIS DE UM CAMPO */
+  .row {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .row .formGroup {
+    flex: 1;
+  }
+  
+  /* BOTÃO */
+  .btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    background: linear-gradient(to right, #3aa4d8, #266d9c);
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+    text-align: center;
+    position: relative;
+    top: -16px;
+
+  }
+  
+  .btn Link {
+    text-decoration: none;
+    color: white;
+    display: block;
+  }
+  

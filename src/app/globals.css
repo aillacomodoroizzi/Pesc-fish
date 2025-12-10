@@ -1,0 +1,67 @@
+
+:root {
+  --cor-principal: #1e4a64;
+  --cor-secundaria: #326891;
+  --cor-destaque: gold;
+  --cor-fundo: #f0f4f8;
+  --cor-branco: #fff;
+  --radius: 10px;
+  --transition: 0.3s;
+  --sombra: 0 6px 20px rgba(0,0,0,0.15);
+  --primary: #0a5c75;       /* azul petróleo */
+  --secondary: #f4d160;     /* dourado suave */
+  --bg-light: #f6f7f9;
+  --text-dark: #2a2a2a;
+
+  /*pagina inical aylla*/
+  
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+/* Oculta a barra de rolagem para Chrome, Safari e Opera */
+body::-webkit-scrollbar, html::-webkit-scrollbar {
+  display: none;
+}
+
+/* Oculta a barra de rolagem para IE, Edge e Firefox */
+body, html {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden; /* Esconde a rolagem horizontal */
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}

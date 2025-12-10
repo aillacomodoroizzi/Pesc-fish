@@ -1,0 +1,135 @@
+/* ========================= */
+/*         HEADER NOVO       */
+/* ========================= */
+
+.header {
+  width: 100%;
+  height: 95px;
+  background: linear-gradient(to right, #075f78, #0d3c55);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* LOGO */
+.logo_area {
+  display: flex;
+  align-items: center;
+  margin: 5px;
+}
+
+.logo {
+  height: 70px;
+}
+
+/* ====================================== */
+/*        BARRA DE PESQUISA — CLARA       */
+/* ====================================== */
+
+.search_container {
+  display: flex;
+  align-items: center;
+  background: #f8fbfd;           /* BARRA CLARA */
+  width: 700px;
+  height: 45px;
+  border-radius: 12px;
+  border: 1px solid #e3edf3;     /* borda suave */
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(255, 255, 255, 0.25);
+  transition: 0.2s ease;
+}
+
+.search_container:focus-within {
+  border-color: #0ba0d8;
+  box-shadow: 0 0 8px rgba(11, 160, 216, 0.45);
+}
+
+.search_bar {
+  flex: 1;
+  height: 100%;
+  padding-left: 16px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #1e2a32;
+}
+
+.search_btn {
+  width: 55px;
+  height: 100%;
+  border: none;
+  background: #0ba0d8;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.search_btn:hover {
+  background: #097ca8;
+}
+
+/* ====================================== */
+/*             CARRINHO + PERFIL          */
+/* ====================================== */
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cart {
+  background: #fff;
+  height: 50px;
+  width: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 2px solid #d8e6ef;
+  transition: 0.2s ease;
+}
+
+.cart:hover {
+  transform: scale(1.05);
+  border-color: #fff;
+}
+
+.profile {
+  height: 55px;
+  width: 55px;
+  border-radius: 50%;
+  background-image: url('/img_perfil2.jpg');
+  background-size: cover;
+  background-position: center;
+  border: 3px solid #d8e6ef;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+
+.profile:hover {
+  transform: scale(1.05);
+  border-color: #fff;
+}
+
+/* ====================================== */
+/*              RESPONSIVIDADE            */
+/* ====================================== */
+
+@media (max-width: 950px) {
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 20px 0;
+    gap: 15px;
+  }
+
+  .search_container {
+    width: 92%;
+  }
+}

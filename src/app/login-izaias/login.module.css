@@ -1,0 +1,135 @@
+/* :root {
+    --bg-deep: #0a2b4c;
+    --bg-ocean: #0f3e6b;
+    --bg-card: #0c2f56;
+    --text: #e9f2fb;
+    --muted: #b6c8dd;
+    --primary: #1ea7ff;
+    --primary-600: #1189d3;
+    --outline: #4fb8ff66;
+    --success: #38d39f;
+    --danger: #ff6b6b;
+    --shadow: 0 8px 24px rgba(0,0,0,.25);
+    --radius: 16px;
+    --radius-sm: 10px;
+    --gap: 16px;
+    --gap-lg: 24px;
+    --maxw: 1100px;
+    --font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  }
+  
+
+  .BtnLogin {
+    color: white;
+    text-decoration: none;
+  }
+  
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+  }
+  
+  body, html {
+    height: 100%;
+  }
+  
+
+  .background {
+    background: linear-gradient(to right, #60b8e0, #0c3649);
+    background-repeat: repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+  }
+  
+
+  .Logo {
+    position: absolute;
+    top: 2rem;
+    left: 51%;
+    transform: translateX(-50%);
+    width: 250px;
+  }
+  
+
+  .login-box {
+    background: #fafafa;
+    padding: 40px;
+    border-radius: var(--radius-sm);
+    text-align: center;
+    height: 500px;
+    width: 400px;
+    box-shadow: var(--shadow);
+    color: #000000;
+    margin-top: 120px;
+  }
+  
+  .avatar img {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    border: 2px solid #e9f2fb;
+  }
+  
+
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    text-align: left;
+    margin: 5px 0 3px 0;
+    font-weight: bold;
+    color: var(--muted);
+  }
+  
+  input {
+    padding: 10px;
+    border: 1px solid var(--outline);
+    background-color: rgb(22, 73, 114);
+    margin-bottom: 15px;
+    border-radius: var(--radius-sm);
+    color: #000000;
+  }
+  
+  input::placeholder {
+    color: var(--muted);
+  }
+  
+ 
+  button {
+    background: #178ad2;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(79, 182, 241, 0.788);
+  }
+  
+  button:hover {
+    filter: brightness(1.1);
+  }
+
+  .links {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .links a {
+    color: #0f3e6b;
+    text-decoration: none;
+    font-size: 14px;
+  }
+   */
